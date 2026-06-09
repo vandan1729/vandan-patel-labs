@@ -1,0 +1,25 @@
+# ── Compiled output ──────────────────────────────────────────
+bin/
+*.class
+
+# ── Eclipse project files ────────────────────────────────────
+.project
+.classpath
+.settings/
+
+# ── IntelliJ IDEA (if you ever switch) ───────────────────────
+.idea/
+*.iml
+
+# ── VS Code ──────────────────────────────────────────────────
+.vscode/
+
+# ── OS generated files ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Build tools (if added later) ─────────────────────────────
+target/
+build/
+*.jar
+*.war
